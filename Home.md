@@ -1,1 +1,1 @@
-Welcome to the juxt-web wiki!
+Welcome to the wiki for the Wii U Miiverse Applet functions
