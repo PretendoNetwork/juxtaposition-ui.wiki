@@ -28,7 +28,7 @@
 
     Shows a confirmation box with the inputted strings. returns true if right button is chosen, and false if the left button is chosen
 
-#### `alert`
+#### `alert(message, btnText)`
 
 * **Arguments:**
      
