@@ -31,8 +31,8 @@ Most of this is assumptions based on observed behavior during testing or example
 
 * **Arguments:**
      
-    * `{unknown}`
-    * `{unknown}`
+    * `{int(?)}`
+    * `{int(?)}`
 
 * **Returns:** `{JSON Document}`
 
